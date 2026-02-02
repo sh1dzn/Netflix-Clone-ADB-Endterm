@@ -1,0 +1,75 @@
+.auth-page {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.auth-container {
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 60px 68px 40px;
+  border-radius: 4px;
+  max-width: 450px;
+  width: 100%;
+}
+
+.auth-container h1 {
+  margin-bottom: 28px;
+  font-size: 32px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 0;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 16px;
+}
+
+.btn-full {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  margin-top: 24px;
+}
+
+.auth-footer {
+  margin-top: 24px;
+  color: #737373;
+  font-size: 14px;
+}
+
+.auth-footer p {
+  margin-bottom: 12px;
+}
+
+.auth-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.demo-credentials {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: rgba(229, 9, 20, 0.1);
+  border-left: 3px solid #e50914;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.demo-credentials strong {
+  color: #e50914;
+}
